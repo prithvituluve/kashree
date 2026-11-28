@@ -1,0 +1,1 @@
+const fs=require('node:fs');const d=JSON.parse(fs.readFileSync('mapping.json','utf8'));fs.writeFileSync('mapping.js','const SHREE_DATA = '+JSON.stringify(d,null,2)+';\nif (typeof module !== "undefined") module.exports = SHREE_DATA;\n');
